@@ -1,0 +1,16 @@
+[project]
+name = "sales_pwa"
+authors = [
+{ name = "Your Company", email = "admin@example.com" }
+]
+description = "Mobile/iPad/Web PWA for Quick Sales and FIFO Debt Management connected to ERPNext"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+# "frappe~=15.0.0" # Được quản lý sẵn bởi bench / container ERPNext
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
